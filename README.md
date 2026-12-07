@@ -1,2 +1,1 @@
-# DisplayZeroLag
-For People who want to have 4:3 in Games which dont directly are able to put your Game into 4:3, 16:10 or have a crosshair.
+Lightweight Windows tool to force 4:3 / 16:10 stretched resolutions and a centered crosshair in any game with zero input lag.
